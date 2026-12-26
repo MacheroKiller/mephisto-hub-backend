@@ -1,0 +1,27 @@
+{
+  "id": "stark-bot",
+  "name": "stark-bot",
+  "tagline": "A WhatsApp bot for groups: it counts messages, helps admins moderate and writes a weekly summary with AI.",
+  "status": "deployed",
+  "category": ["bot", "ai", "community"],
+  "stack": [
+    "TypeScript",
+    "Bun",
+    "Baileys",
+    "MongoDB",
+    "Gemini API",
+    "Docker",
+    "Railway"
+  ],
+  "demoUrl": null,
+  "repoUrl": "https://github.com/MacheroKiller/stark-bot",
+  "backendRepoUrl": null,
+  "docsUrl": null,
+  "accentColor": "#25d366",
+  "coverImage": null,
+  "screenshots": [],
+  "problem": null,
+  "architectureDiagram": null,
+  "featured": false,
+  "order": 2
+}

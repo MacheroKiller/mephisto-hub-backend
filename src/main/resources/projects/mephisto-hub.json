@@ -1,7 +1,7 @@
 {
   "id": "mephisto-hub",
   "name": "Mephisto Hub",
-  "tagline": "The personal ecosystem of a Staff Engineer building independent, product-grade systems.",
+  "tagline": "The personal ecosystem of a Software Developer building independent, product-grade systems.",
   "status": "active",
   "category": ["full-stack", "portfolio", "developer-hub"],
   "stack": [
@@ -23,5 +23,5 @@
   "problem": "markdown/mephisto-hub/problem.md",
   "architectureDiagram": null,
   "featured": true,
-  "order": 0
+  "order": 1
 }

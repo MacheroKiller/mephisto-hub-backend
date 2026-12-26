@@ -1,0 +1,26 @@
+{
+  "id": "shiori",
+  "name": "Shiori",
+  "tagline": "My project to learn Rust: it follows anime releases on AniList and announces what is new on Telegram.",
+  "status": "in-progress",
+  "category": ["learning", "backend", "bot"],
+  "stack": [
+    "Rust",
+    "Tokio",
+    "SQLx",
+    "PostgreSQL",
+    "AniList GraphQL",
+    "Telegram Bot API"
+  ],
+  "demoUrl": null,
+  "repoUrl": "https://github.com/MacheroKiller/shiori",
+  "backendRepoUrl": null,
+  "docsUrl": null,
+  "accentColor": "#f74c00",
+  "coverImage": null,
+  "screenshots": [],
+  "problem": null,
+  "architectureDiagram": null,
+  "featured": false,
+  "order": 4
+}

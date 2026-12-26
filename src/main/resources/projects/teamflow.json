@@ -6,7 +6,6 @@
   "category": ["full-stack", "ai", "productivity"],
   "stack": [
     "Angular",
-    "Angular CDK",
     "Spring Boot",
     "Spring AI (MCP)",
     "Java 21",
@@ -24,5 +23,5 @@
   "problem": "markdown/teamflow/problem.md",
   "architectureDiagram": null,
   "featured": true,
-  "order": 1
+  "order": 0
 }

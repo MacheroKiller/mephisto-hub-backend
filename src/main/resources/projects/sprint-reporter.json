@@ -1,0 +1,24 @@
+{
+  "id": "sprint-reporter",
+  "name": "sprint-reporter",
+  "tagline": "A command-line tool that reads my sprint stories from Taiga and drafts the report with a local AI model.",
+  "status": "in-progress",
+  "category": ["cli", "ai", "productivity"],
+  "stack": [
+    "Python",
+    "Taiga API",
+    "Ollama",
+    "Qwen3"
+  ],
+  "demoUrl": null,
+  "repoUrl": "https://github.com/MacheroKiller/sprint-reporter",
+  "backendRepoUrl": null,
+  "docsUrl": null,
+  "accentColor": "#ffd43b",
+  "coverImage": null,
+  "screenshots": [],
+  "problem": null,
+  "architectureDiagram": null,
+  "featured": false,
+  "order": 3
+}
