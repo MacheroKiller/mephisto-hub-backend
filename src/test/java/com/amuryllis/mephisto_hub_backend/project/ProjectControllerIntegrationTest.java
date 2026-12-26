@@ -1,5 +1,6 @@
 package com.amuryllis.mephisto_hub_backend.project;
 
+import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.resttestclient.autoconfigure.AutoConfigureRestTestClient;
@@ -21,7 +22,7 @@ class ProjectControllerIntegrationTest {
   @Autowired private RestTestClient restTestClient;
 
   @Test
-  void listingProjects_withoutAuth_returns200AndBothManifests() {
+  void listingProjects_withoutAuth_returns200AndEveryManifestInOrder() {
     restTestClient
         .get()
         .uri("/api/projects")
@@ -29,11 +30,7 @@ class ProjectControllerIntegrationTest {
         .expectStatus()
         .isOk()
         .expectBody()
-        .jsonPath("$.length()")
-        .isEqualTo(2)
-        .jsonPath("$[0].id")
-        .isEqualTo("mephisto-hub")
-        .jsonPath("$[1].id")
-        .isEqualTo("teamflow");
+        .jsonPath("$[*].id")
+        .isEqualTo(List.of("teamflow", "mephisto-hub", "stark-bot", "sprint-reporter", "shiori"));
   }
 }

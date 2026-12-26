@@ -1,14 +1,13 @@
 {
   "id": "teamflow",
   "name": "TeamFlow",
-  "tagline": "Sprint and project management, built from the frustrations of using someone else's.",
+  "tagline": "A sprint board where Claude works too: it proposes and moves stories through MCP, and people decide what gets in.",
   "status": "deployed",
-  "category": ["full-stack", "saas", "productivity"],
+  "category": ["full-stack", "ai", "productivity"],
   "stack": [
     "Angular",
-    "Signal Forms",
-    "Angular CDK",
     "Spring Boot",
+    "Spring AI (MCP)",
     "Java 21",
     "PostgreSQL",
     "JWT",
@@ -19,10 +18,10 @@
   "backendRepoUrl": "https://github.com/MacheroKiller/teamflow-backend",
   "docsUrl": null,
   "accentColor": "#7aa2f7",
-  "coverImage": "/assets/projects/teamflow/cover.png",
+  "coverImage": "/images/art/projects/teamflow-800.webp",
   "screenshots": [],
   "problem": "markdown/teamflow/problem.md",
   "architectureDiagram": null,
   "featured": true,
-  "order": 1
+  "order": 0
 }
